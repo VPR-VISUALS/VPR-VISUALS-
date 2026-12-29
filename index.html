@@ -91,11 +91,101 @@ footer{padding:25px 8%;border-top:1px solid #333;color:#999;font-size:12px}
 </div>
 </section>
 
-<section id="contact">
-<h2>Let's Create <span>Together.</span></h2>
-<p>For collaborations, production enquiries and business opportunities:</p>
-<a class="btn" href="mailto:praveenvadivelu0877@gmail.com">CONTACT VPR VISUALS</a>
-<p>praveenvadivelu0877@gmail.com</p>
+
+<section id="contact" class="dark">
+<h2>Client <span>Enquiry.</span></h2>
+<p>Have a project in mind? Share your requirements with VPR VISUALS.</p>
+
+<form id="enquiryForm" style="max-width:650px;margin-top:30px;">
+
+<label>Full Name</label>
+<input type="text" id="clientName" required placeholder="Enter your name" style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
+
+<label>Email Address</label>
+<input type="email" id="clientEmail" required placeholder="Enter your email" style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
+
+<label>Phone / WhatsApp</label>
+<input type="tel" id="clientPhone" required placeholder="Enter phone number" style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
+
+<label>Client Type</label>
+<select id="clientType" required style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
+<option value="">Select client type</option>
+<option>Individual / Independent Filmmaker</option>
+<option>Producer / Production Company</option>
+<option>Business / Brand</option>
+<option>YouTube / Digital Creator</option>
+<option>Other</option>
+</select>
+
+<label>Enquiry Division</label>
+<select id="division" required style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
+<option value="">Select division</option>
+<option>Production</option>
+<option>Post-Production</option>
+</select>
+
+<label>Project Type</label>
+<select id="projectType" required style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
+<option value="">Select project type</option>
+<option>Short Film</option>
+<option>Feature Film</option>
+<option>Pilot Film</option>
+<option>Commercial Advertisement</option>
+<option>Promotional Video</option>
+<option>Video Editing</option>
+<option>Colour Grading</option>
+<option>Sound Design / Dubbing</option>
+<option>VFX</option>
+<option>Other</option>
+</select>
+
+<label>Estimated Project Budget</label>
+<input type="text" id="budget" placeholder="Enter estimated budget" style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
+
+<label>Expected Completion Date</label>
+<input type="date" id="deadline" style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
+
+<label>Project Description</label>
+<textarea id="description" required rows="5" placeholder="Describe your project..." style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;"></textarea>
+
+<button type="submit" class="btn" style="border:none;cursor:pointer;">SUBMIT ENQUIRY</button>
+</form>
+
+<p style="margin-top:25px;">For direct contact: praveenvadivelu0877@gmail.com</p>
+
+<p>Production enquiries are subject to project evaluation and investment approval. VPR VISUALS does not arrange crew, cameras or production equipment.</p>
+
+<script>
+document.getElementById("enquiryForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const name=document.getElementById("clientName").value;
+const email=document.getElementById("clientEmail").value;
+const phone=document.getElementById("clientPhone").value;
+const client=document.getElementById("clientType").value;
+const division=document.getElementById("division").value;
+const project=document.getElementById("projectType").value;
+const budget=document.getElementById("budget").value;
+const deadline=document.getElementById("deadline").value;
+const description=document.getElementById("description").value;
+
+const subject=encodeURIComponent("New Client Enquiry - "+division);
+const body=encodeURIComponent(
+"CLIENT ENQUIRY\n\n"+
+"Name: "+name+"\n"+
+"Email: "+email+"\n"+
+"Phone: "+phone+"\n"+
+"Client Type: "+client+"\n"+
+"Division: "+division+"\n"+
+"Project Type: "+project+"\n"+
+"Budget: "+budget+"\n"+
+"Completion Date: "+deadline+"\n\n"+
+"Project Description:\n"+description
+);
+
+window.location.href="mailto:praveenvadivelu0877@gmail.com?subject="+subject+"&body="+body;
+});
+</script>
 </section>
 
 <footer>© 2026 VPR VISUALS. ALL RIGHTS RESERVED.</footer>
