@@ -127,16 +127,27 @@ footer{padding:25px 8%;border-top:1px solid #333;color:#999;font-size:12px}
 <label>Project Type</label>
 <select id="projectType" required style="width:100%;padding:13px;margin:8px 0 18px;background:#080808;color:white;border:1px solid #555;">
 <option value="">Select project type</option>
+<label>Project Type</label>
+<select id="projectType" required>
+<option value="">Select project type</option>
+
+<optgroup label="Production">
 <option>Short Film</option>
 <option>Feature Film</option>
 <option>Pilot Film</option>
 <option>Commercial Advertisement</option>
 <option>Promotional Video</option>
+</optgroup>
+
+<optgroup label="Post-Production">
 <option>Video Editing</option>
 <option>Colour Grading</option>
 <option>Sound Design / Dubbing</option>
 <option>VFX</option>
 <option>Other</option>
+</optgroup>
+
+</select>
 </select>
 
 <label>Estimated Project Budget</label>
